@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Планировщик задач и продуктивности</title>
+  <link rel="stylesheet" href="planer.css">
+</head>
+<body>
+  <header>
+    <h1>Планировщик задач и продуктивности</h1>
+    <div id="datetime"></div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="timer.html">Таймер</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="planner">
+      <h2>Добавить задачу</h2>
+      <input type="text" id="taskInput" placeholder="Введите задачу">
+      <select id="category">
+        <option>Учёба</option>
+        <option>Работа</option>
+        <option>Отдых</option>
+      </select>
+      <select id="priority">
+        <option>Низкий</option>
+        <option>Средний</option>
+        <option>Высокий</option>
+      </select>
+      <button onclick="addTask()">Добавить</button>
+      <ul id="taskList"></ul>
+    </section>
+    <section id="productivity">
+      <h2>Калькулятор продуктивности</h2>
+      <label>Учёба: <input type="number" id="studyHours" min="0"></label>
+      <label>Работа: <input type="number" id="workHours" min="0"></label>
+      <label>Отдых: <input type="number" id="restHours" min="0"></label>
+      <label>Развлечения: <input type="number" id="funHours" min="0"></label>
+      <button onclick="calculateProductivity()">Рассчитать</button>
+      <p id="result"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy;@ Сделано: Шукатаев Бахтияр</p>
+  </footer>
+
+  <script src="planer.js"></script>
+</body>
+</html>

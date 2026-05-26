@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #cb997e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+nav {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  background: #fff;
+  color: #ddbea9;
+  padding: 8px 16px;
+  border: 2px solid #ddbea9;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+nav a:hover {
+  background: #ddbea9;
+  color: white;
+}
+
+section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#timer {
+  font-size: 2.5em;
+  text-align: center;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  display: inline-block;
+  background-color: #ddbea9;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px 5px 0 0;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #ddbea9;
+}
+
+#tips p {
+  background: #ffe0b2;
+  border-left: 5px solid #ddbea9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+footer {
+  background: #ddbea9;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+#pomodoro label {
+  font-weight: 500;
+  margin-top: 10px;
+  display: block;
+}
+
+#timer {
+  background: #fff3e0;
+  color: #ddbea9;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+  margin-bottom: 15px;
+}
+
+#pomodoro section,
+#advice section {
+  border-top: 4px solid #ddbea9;
+}
+

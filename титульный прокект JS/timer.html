@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Таймер и Рекомендации</title>
+  <link rel="stylesheet" href="timer.css">
+</head>
+<body>
+  <header>
+    <h1>Таймер Pomodoro</h1>
+    <div id="datetime"></div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="planer.html">Планировщик</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="pomodoro">
+      <h2>Настройки таймера</h2>
+      <label>Рабочее время (мин): <input type="number" id="workTime" value="25"></label>
+      <label>Перерыв (мин): <input type="number" id="breakTime" value="5"></label>
+      <div id="timer">25:00</div>
+      <button onclick="startTimer()">Старт</button>
+      <button onclick="pauseTimer()">Пауза</button>
+      <button onclick="resetTimer()">Сброс</button>
+    </section>
+
+    <section id="advice">
+      <h2>Полезные советы по тайм-менеджменту</h2>
+      <div id="tips">
+        <p>Загрузка советов...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Сделано: Шукатаев Бахтияр</p>
+  </footer>
+
+  <script src="timer.js"></script>
+</body>
+</html>
